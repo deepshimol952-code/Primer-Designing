@@ -1,4 +1,3 @@
-
 #PRIMER DESIGN TOOL
 
 sequence = input("Enter DNA Sequence: ").upper()
